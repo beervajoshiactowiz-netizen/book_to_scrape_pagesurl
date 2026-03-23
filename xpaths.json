@@ -1,0 +1,8 @@
+{
+  "prod_path":"//article[@class='product_pod']",
+  "image_path": "string(.//div[@class='image_container']/a/img/@src)",
+  "prodUrl_path": "string(.//div[@class='image_container']/a/@href)",
+  "name_path": "string(.//h3/a/@title)",
+  "price_path": "string(.//p[@class='price_color'])",
+  "availability_path": "string(.//p[@class='instock availability'])"
+}
